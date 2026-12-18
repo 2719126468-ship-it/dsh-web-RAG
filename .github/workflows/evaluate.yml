@@ -72,5 +72,6 @@ jobs:
         with:
           name: eval-${{ inputs.dataset }}-critic-${{ inputs.use_critic }}
           path: rag-private-docs/eval/results/*.json
+          retention-days: 3
           if-no-files-found: warn
           retention-days: 30

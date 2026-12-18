@@ -41,5 +41,6 @@ jobs:
         with:
           name: probe-stability-result
           path: rag-private-docs/src/probe_stability_results.json
+          retention-days: 3
           if-no-files-found: warn
           retention-days: 30

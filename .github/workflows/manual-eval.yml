@@ -60,4 +60,5 @@ jobs:
         with:
           name: eval-results
           path: rag-private-docs/eval/results/*.json
+          retention-days: 3
           retention-days: 30
